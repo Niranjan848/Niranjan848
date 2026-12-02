@@ -1,4 +1,6 @@
-## Hi there 👋
+<p align="center">
+  <img src="./nametag-dev.gif" alt="Megavath Niranjan" width="100%">
+</p>
 
 <!--
 **Niranjan848/Niranjan848** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
