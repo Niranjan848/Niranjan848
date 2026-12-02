@@ -13,4 +13,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-![3D animated MEGAVAT name](https://github.com/user-attachments/assets/d8f44112-fab5-4406-987b-374705a0a918)
+!["C:\Users\niranjan\Downloads\nametag-dev (1).gif"](https://github.com/user-attachments/assets/d8f44112-fab5-4406-987b-374705a0a918)
